@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#071426,#0b3d91,#0a7cff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0a7cff;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
